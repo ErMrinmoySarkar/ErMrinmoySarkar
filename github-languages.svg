@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="t d">
+<title id="t">Top languages</title>
+<desc id="d">Share of code by language across public, non-fork repositories.</desc>
+<style>
+text{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.h{font-size:15px;font-weight:700;fill:#38bdf8}
+.sub{font-size:10px;fill:#64748b}
+.n{font-size:24px;font-weight:700;fill:#e2e8f0}
+.l{font-size:11px;fill:#cbd5e1}
+.big{font-size:30px;font-weight:700;fill:#e2e8f0}
+.d{font-size:10px;fill:#64748b}
+
+</style>
+<rect x="0.5" y="0.5" width="899" height="149" rx="10" fill="#0B1020" stroke="#1e293b"/>
+<text class="h" x="28" y="36">Top Languages</text>
+<text class="sub" x="872" y="36" text-anchor="end">by code size, public repos</text>
+<defs><clipPath id="bar"><rect x="28" y="62" width="844" height="10" rx="5"/></clipPath></defs>
+<g clip-path="url(#bar)">
+<rect x="28.00" y="62" width="281.73" height="10" fill="#f1e05a"/>
+<rect x="309.73" y="62" width="256.19" height="10" fill="#b07219"/>
+<rect x="565.92" y="62" width="97.95" height="10" fill="#663399"/>
+<rect x="663.87" y="62" width="82.64" height="10" fill="#a91e50"/>
+<rect x="746.52" y="62" width="77.24" height="10" fill="#3572A5"/>
+<rect x="823.75" y="62" width="48.25" height="10" fill="#e34c26"/>
+</g>
+<circle cx="33.0" cy="106" r="5" fill="#f1e05a"/>
+<text class="l" x="44.0" y="110">JavaScript</text>
+<text class="d" x="44.0" y="128">33.4%</text>
+<circle cx="173.7" cy="106" r="5" fill="#b07219"/>
+<text class="l" x="184.7" y="110">Java</text>
+<text class="d" x="184.7" y="128">30.4%</text>
+<circle cx="314.3" cy="106" r="5" fill="#663399"/>
+<text class="l" x="325.3" y="110">CSS</text>
+<text class="d" x="325.3" y="128">11.6%</text>
+<circle cx="455.0" cy="106" r="5" fill="#a91e50"/>
+<text class="l" x="466.0" y="110">EJS</text>
+<text class="d" x="466.0" y="128">9.8%</text>
+<circle cx="595.7" cy="106" r="5" fill="#3572A5"/>
+<text class="l" x="606.7" y="110">Python</text>
+<text class="d" x="606.7" y="128">9.2%</text>
+<circle cx="736.3" cy="106" r="5" fill="#e34c26"/>
+<text class="l" x="747.3" y="110">HTML</text>
+<text class="d" x="747.3" y="128">5.7%</text>
+</svg>
