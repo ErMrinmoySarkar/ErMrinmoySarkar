@@ -1,0 +1,29 @@
+{
+  "login": "ErMrinmoySarkar",
+  "totalContributions": 545,
+  "totalCommits": 527,
+  "pullRequests": 4,
+  "issues": 0,
+  "starsEarned": 0,
+  "publicRepos": 13,
+  "currentStreak": {
+    "days": 23,
+    "start": "2026-11-26",
+    "end": "2026-12-18"
+  },
+  "longestStreak": {
+    "days": 23,
+    "start": "2026-11-26",
+    "end": "2026-12-18"
+  },
+  "contributionsLastYear": 512,
+  "languages": {
+    "HTML": 15453,
+    "CSS": 31373,
+    "JavaScript": 90239,
+    "EJS": 26471,
+    "Python": 24739,
+    "Java": 95446
+  },
+  "generatedAt": "2026-12-19T08:04:50Z"
+}
