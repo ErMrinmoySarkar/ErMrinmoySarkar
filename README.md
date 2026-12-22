@@ -19,13 +19,12 @@
 - 👯 Open to collaborating on **real-world problem solving**
 - 🤖 Interested in **AI Agents and Automation**
 - 💬 Ask me about **Java, DSA, React, Node.js, Express and MongoDB**
-- 📂 My projects: [github.com/ErMrinmoySarkar](https://github.com/ErMrinmoySarkar?tab=repositories)
 
 ## 🛠️ Languages and Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?perline=9&i=java,py,js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,mysql,postgres,redis,aws,docker,kubernetes,git,babel" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Redux, Tailwind, Node.js, Express, MongoDB, MySQL, PostgreSQL, Redis, AWS, Docker, Kubernetes, Git, Babel" />
+<img src="https://skillicons.dev/icons?perline=9&i=java,js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,mysql,postgres,redis,aws,docker,kubernetes" alt="Java, JavaScript, TypeScript, React, Next.js, Redux, Tailwind, Node.js, Express, MongoDB, MySQL, PostgreSQL, Redis, AWS, Docker, Kubernetes" />
 
 </div>
 
