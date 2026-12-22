@@ -1,31 +1,60 @@
-<h1 align="center">Hi 👋, I'm Mrinmoy Sarkar</h1>
-<h3 align="center">Solve Real World Problem and Build Scalable System as a Full Stack Developer.</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ermrinmoysarkar&label=Profile%20views&color=0e75b6&style=flat" alt="ermrinmoysarkar" /> </p>
+<img src="assets/banner.svg" alt="Mrinmoy Sarkar - Solve Real World Problem and Build Scalable System" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ermrinmoysarkar" alt="ermrinmoysarkar" /></a> </p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=70A5FD&center=true&vCenter=true&width=600&height=60&lines=Full+Stack+Dev;Solve+Real+World+Problems;Good+Communicator;Build+Scalable+Systems;AI+Agents+%26+Automation" alt="Full Stack Dev, problem solver, AI agents and automation" /></a>
 
-- 🌱 I’m currently learning **System Design, Backend Architecture, Scalability,Caching**
+<a href="https://www.linkedin.com/in/mrinmoy-sarkar-5732b5361/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/ermrinmoy/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-- 👯 I’m looking to collaborate on **Real-World Problem Solver**
+<img src="https://komarev.com/ghpvc/?username=ermrinmoysarkar&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FErMrinmoySarkar&query=%24.public_repos&label=Total%20Repos&color=bf91f3&style=flat" alt="Total public repos" />
 
-- 👨‍💻 All of my projects are available at [https://github.com/ErMrinmoySarkar](https://github.com/ErMrinmoySarkar)
+</div>
 
-- 💬 Ask me about **Java, DSA, React, Node.js, Express & MongoDB**
+## 👨‍💻 About Me
 
-- 📫 How to reach me **learnermrinmoy@gmail.com**
+- 🌱 Learning **System Design, Backend Architecture, Scalability and Caching**
+- 👯 Open to collaborating on **real-world problem solving**
+- 🤖 Interested in **AI Agents and Automation**
+- 💬 Ask me about **Java, DSA, React, Node.js, Express and MongoDB**
+- 📂 My projects: [github.com/ErMrinmoySarkar](https://github.com/ErMrinmoySarkar?tab=repositories)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/mrinmoy-sarkar-5732b5361/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mrinmoy-sarkar-5732b5361/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/ermrinmoy/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/ermrinmoy/" height="30" width="40" /></a>
-</p>
+## 🛠️ Languages and Tools
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<div align="center">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ermrinmoysarkar&show_icons=true&locale=en&layout=compact" alt="ermrinmoysarkar" /></p>
+<img src="https://skillicons.dev/icons?perline=9&i=java,py,js,ts,react,nextjs,redux,tailwind,nodejs,express,mongodb,mysql,postgres,redis,aws,docker,kubernetes,git,babel" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Redux, Tailwind, Node.js, Express, MongoDB, MySQL, PostgreSQL, Redis, AWS, Docker, Kubernetes, Git, Babel" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ermrinmoysarkar&show_icons=true&locale=en" alt="ermrinmoysarkar" /></p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ermrinmoysarkar&" alt="ermrinmoysarkar" /></p>
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" width="49%" />
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Top languages by commit" width="49%" />
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top languages by repo" width="49%" />
+<img src="https://streak-stats.demolab.com/?user=ErMrinmoySarkar&theme=tokyonight&hide_border=true" alt="Contribution streak" width="49%" />
+
+</div>
+
+<details>
+<summary>📈 <b>Profile details</b> <i>(click to expand)</i></summary>
+<br />
+<div align="center">
+
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%" />
+<img src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time" width="49%" />
+
+</div>
+</details>
+
+## 📉 Contribution Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ErMrinmoySarkar&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+
+## 🐟 Contribution Fish
+
+<img src="assets/fish.svg" alt="A fish eating my contribution squares" width="100%" />
