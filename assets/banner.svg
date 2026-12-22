@@ -1,1 +1,17 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#0d1b22"/><stop offset="0.5" stop-color="#1e3a47"/><stop offset="1" stop-color="#4a47b0"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="300" fill="url(#g)"/>
+    <path d="M0 262 C220 252 520 222 780 232 S1100 262 1200 244 V300 H0Z" fill="#0d1117" opacity="0.35"/>
+    <path d="M0 282 C200 250 440 262 700 286 S1040 280 1200 244 V300 H0Z" fill="#0d1117" opacity="0.7"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-weight="700">
+    <text x="600" y="142" font-size="76">Mrinmoy Sarkar</text>
+    <text x="600" y="202" font-size="25">Solve Real World Problem and Build Scalable System</text>
+  </g>
+</svg>
