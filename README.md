@@ -50,10 +50,6 @@
 </div>
 </details>
 
-## 📉 Contribution Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ErMrinmoySarkar&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
-
 ## 🐟 Contribution Fish
 
 <img src="assets/fish.svg" alt="A fish eating my contribution squares" width="100%" />
