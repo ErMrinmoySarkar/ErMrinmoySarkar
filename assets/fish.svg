@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908 186" width="908" height="186">
 <rect width="908" height="186" rx="10" fill="#0d1117"/>
-<text x="30" y="24" fill="#70a5fd" font-family="Segoe UI,sans-serif" font-size="14">Feeding on 545 contributions</text>
+<text x="30" y="24" fill="#70a5fd" font-family="Segoe UI,sans-serif" font-size="14">Feeding on 546 contributions</text>
 <rect x="30" y="40" width="12" height="12" rx="3" fill="#161b22"/>
 <rect x="30" y="56" width="12" height="12" rx="3" fill="#161b22"/>
 <rect x="30" y="56" width="12" height="12" rx="3" fill="#0e4429"><animate attributeName="opacity" calcMode="discrete" values="1;0;0" keyTimes="0;0.03460;1" dur="22.8s" repeatCount="indefinite"/></rect>
